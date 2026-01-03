@@ -16,7 +16,7 @@ No IDE is required.
 DRAFT
 > If you need help installing Java or configuring your environment, see:  
 > **Setup and Installation** (separate document).
---!>
+-->
 
 ---
 
