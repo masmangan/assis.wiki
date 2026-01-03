@@ -49,10 +49,10 @@ wget https://github.com/masmangan/assis/releases/download/v0.8.0/assis-0.8.0.jar
 If `wget` is not available, you may use:
 
 ```bash
-curl -LO https://github.com/masmangan/assis/releases/latest/download/assis.jar
+curl https://github.com/masmangan/assis/releases/download/v0.8.0/assis-0.8.0.jar -o assis.jar
 ```
 
-Or download the file manually from the GitHub Releases page.
+Or download the file manually from the GitHub Releases page and save it as assis.jar.
 
 ---
 
