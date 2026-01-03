@@ -31,3 +31,4 @@ Open your system terminal.
 ```bash
 mkdir assis-gs
 cd assis-gs
+```
