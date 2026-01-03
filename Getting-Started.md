@@ -1,4 +1,4 @@
-# Getting Started 
+# Getting Started
 
 This guide shows how to run **ASSIS** from the command line and generate your first UML diagram from a minimal Java source file.
 
@@ -12,8 +12,7 @@ No IDE is required.
 - **JDK 17 or newer**
 - A **text editor** (any: `vi`, `nano`, VS Code, etc.)
 
-<!-- 
-DRAFT
+<!--
 > If you need help installing Java or configuring your environment, see:  
 > **Setup and Installation** (separate document).
 -->
@@ -32,3 +31,136 @@ Open your system terminal.
 mkdir assis-gs
 cd assis-gs
 ```
+
+This directory will hold:
+- Java source files
+- ASSIS output diagrams
+
+---
+
+## Step 3: Download ASSIS
+
+Download the ASSIS JAR from GitHub releases:
+
+```bash
+wget https://github.com/masmangan/assis/releases/latest/download/assis.jar
+```
+
+If `wget` is not available, you may use:
+
+```bash
+curl -LO https://github.com/masmangan/assis/releases/latest/download/assis.jar
+```
+
+Or download the file manually from the GitHub Releases page.
+
+---
+
+## Step 4: Verify ASSIS is working
+
+Run:
+
+```bash
+java -jar assis.jar --version
+```
+
+You should see the ASSIS version printed on the terminal.
+
+✔ **Quick check:** if this works, ASSIS is correctly installed.
+
+---
+
+## Step 5: Create a minimal Java file
+
+Create a file named `A.java` with a single class.
+
+Using the command line:
+
+```bash
+cat <<EOF > A.java
+class A {
+}
+EOF
+```
+
+This creates a simple possible Java type ASSIS can analyze.
+
+---
+
+## Step 6: Run ASSIS
+
+Run ASSIS in the current directory:
+
+```bash
+java -jar assis.jar
+```
+
+ASSIS will:
+- Scan Java source files
+- Generate UML diagrams in PlantUML format
+
+---
+
+## Step 7: Open the generated diagram
+
+Look for the generated `.puml` file, typically under:
+
+```text
+docs/diagrams/src/
+```
+
+For example:
+
+```text
+docs/diagrams/src/class.puml
+```
+
+Open this file with:
+- a text editor, or
+- PlantUML tools (VS Code, Eclipse, PlantUML Online Server)
+
+✔ You are done.
+
+You have successfully generated a UML class diagram from Java source code.
+
+---
+
+## What’s next?
+
+From here, you can:
+
+- Run ASSIS on **another Java codebase**
+- Try the **VS Code Quick Start**
+- Try the **Eclipse Quick Start**
+- Read the **User Manual**
+- Learn how to **interpret ASSIS diagrams**
+
+---
+
+## Found a problem?
+
+If something did not work as expected, please report it:
+
+👉 GitHub Issues  
+https://github.com/masmangan/assis/issues
+
+When reporting an issue, include:
+- Your operating system
+- Java version (`java -version`)
+- ASSIS version
+- The command you ran
+- Any error message
+
+---
+
+## Final note
+
+ASSIS is a **static analysis tool**.
+
+It does not:
+- execute Java code
+- require a build
+- depend on frameworks
+- infer runtime behavior
+
+It simply reads Java source files and exposes their structure.
