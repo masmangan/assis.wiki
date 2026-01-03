@@ -38,8 +38,8 @@ cd assis-gs
 
 This directory will hold:
 - a Java source file (A.java)
-- a PlantUML file (diagram.puml)
-
+- a PlantUML file (class-diagram.puml)
+- a ASSIS CLI file (assis-cli*.jar)
 ---
 
 ## Step 3: Download ASSIS
