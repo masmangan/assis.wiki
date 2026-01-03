@@ -43,13 +43,13 @@ This directory will hold:
 Download the ASSIS JAR from GitHub releases:
 
 ```bash
-wget https://github.com/masmangan/assis/releases/download/v0.8.0/assis-0.8.0.jar -O assis.jar
+wget https://github.com/masmangan/assis/releases/download/v0.9.2/assis-cli-0.9.2.jar -O assis.jar
 ```
 
 If `wget` is not available, you may use:
 
 ```bash
-curl https://github.com/masmangan/assis/releases/download/v0.8.0/assis-0.8.0.jar -O assis.jar
+curl https://github.com/masmangan/assis/releases/download/v0.9.2/assis-cli-0.9.2.jar -O assis.jar
 ```
 
 Or download the file manually from the GitHub Releases page and save it as assis.jar.
