@@ -1,6 +1,6 @@
 # Getting Started
 
-This guide shows how to run **ASSIS** from the command line and generate your first UML diagram from a minimal Java source file.
+This guide shows how to run **ASSIS CLI** from the command line and generate your first UML diagram from a minimal Java source file.
 
 No IDE is required.
 
@@ -33,8 +33,8 @@ cd assis-gs
 ```
 
 This directory will hold:
-- Java source files
-- ASSIS output diagrams
+- a Java source file (A.java)
+- a PlantUML file (diagram.puml)
 
 ---
 
@@ -83,7 +83,7 @@ class A {
 EOF
 ```
 
-This creates a simple possible Java type ASSIS can analyze.
+This creates a simple Java type to analyze.
 
 ---
 
@@ -92,39 +92,31 @@ This creates a simple possible Java type ASSIS can analyze.
 Run ASSIS in the current directory:
 
 ```bash
-java -jar assis.jar
+java -jar assis.jar -sourcepath . -d diagram.puml
 ```
 
 ASSIS will:
-- Scan Java source files
-- Generate UML diagrams in PlantUML format
+- Scan Java source files on the indicated -sourcepath folder
+- Generate UML diagrams in PlantUML format on the indicated -d folder
 
 ---
 
 ## Step 7: Open the generated diagram
 
-Look for the generated `.puml` file, typically under:
+Look for the generated `diagram.puml` file, typically contains:
 
 ```text
-docs/diagrams/src/
+class A {
+}
 ```
-
-For example:
-
-```text
-docs/diagrams/src/class.puml
-```
-
-Open this file with:
-- a text editor, or
-- PlantUML tools (VS Code, Eclipse, PlantUML Online Server)
 
 ✔ You are done.
 
-You have successfully generated a UML class diagram from Java source code.
+You have successfully generated a PlantUML class diagram from Java source code.
 
 ---
 
+<!--
 ## What’s next?
 
 From here, you can:
@@ -132,8 +124,12 @@ From here, you can:
 - Run ASSIS on **another Java codebase**
 - Try the **VS Code Quick Start**
 - Try the **Eclipse Quick Start**
+- Use a PlantUML **viewer** to see the diagram
+- Use a PlantUML **export tool** to generate an image of the diagram
 - Read the **User Manual**
 - Learn how to **interpret ASSIS diagrams**
+
+-->
 
 ---
 
@@ -144,12 +140,15 @@ If something did not work as expected, please report it:
 👉 GitHub Issues  
 https://github.com/masmangan/assis/issues
 
+<!--
 When reporting an issue, include:
 - Your operating system
 - Java version (`java -version`)
 - ASSIS version
 - The command you ran
+- a screenshot of the error message
 - Any error message
+-->
 
 ---
 
