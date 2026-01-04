@@ -141,9 +141,9 @@ You have successfully generated a PlantUML class diagram from Java source code.
 > ```
 > But ASSIS does this by default, since this guide has no `src/main/java` or `src/` folders.
 >
----
 
 <!--
+---
 ## What’s next?
 
 From here, you can:
