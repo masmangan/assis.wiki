@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Started (bash)
 
 This guide shows how to run **ASSIS CLI** from the command line and generate your first UML diagram from a minimal Java source file.
 
@@ -39,12 +39,12 @@ cd assis-gs
 This directory will hold:
 - a Java source file (A.java)
 - a PlantUML file (class-diagram.puml)
-- a ASSIS CLI file (assis-cli*.jar)
+- a ASSIS CLI file (assis.jar)
 ---
 
 ## Step 3: Download ASSIS
 
-Download the ASSIS JAR from GitHub releases:
+Download the ASSIS jar file from ASSIS GitHub Releases:
 
 ```bash
 wget https://github.com/masmangan/assis/releases/download/v0.9.2/assis-cli-0.9.2.jar -O assis.jar
