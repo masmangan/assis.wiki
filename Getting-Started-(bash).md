@@ -24,7 +24,7 @@ No IDE is required.
 Open your system terminal.
 
 > [!TIP]
-> If you are using PowerShell, please don't! :ˆ).
+> If you are using PowerShell... please don't! 😄.
 >
 > (Just kidding — ASSIS works there too, but examples assume a Unix-like shell.)
 ---
@@ -38,8 +38,8 @@ cd assis-gs
 
 This directory will hold:
 - a Java source file (A.java)
-- a PlantUML file (class-diagram.puml)
-- a ASSIS CLI file (assis.jar)
+- a PlantUML file (docs/diagrams/src/class-diagram.puml)
+- the ASSIS CLI JAR file (assis.jar)
 ---
 
 ## Step 3: Download ASSIS
@@ -96,12 +96,12 @@ This creates a simple Java type to analyze.
 Run ASSIS in the current directory:
 
 ```bash
-java -jar assis.jar -sourcepath . -d diagram.puml
+java -jar assis.jar
 ```
 
 ASSIS will:
-- Scan Java source files on the indicated -sourcepath folder
-- Generate UML diagrams in PlantUML format on the indicated -d folder
+- Scan Java source files in the current folder.
+- Generate UML diagrams in PlantUML format in the `docs/diagrams/src/` folder.
 
 > [!TIP]
 > Make your life easier, make an alias to run ASSIS:
@@ -110,8 +110,9 @@ ASSIS will:
 > ```
 > So you can just:
 > ```bash
-> assis -sourcepath . -d diagram.puml
+> assis
 > ```
+> You may add this alias to your ~/.bashrc or ~/.zshrc.
 ---
 
 ## Step 7: Open the generated diagram
@@ -129,6 +130,17 @@ class A {
 
 You have successfully generated a PlantUML class diagram from Java source code.
 
+> [!TIP]
+> If you can't help yourself, check the ASSIS options:
+> ```bash
+> java -jar assis.jar --help
+> ```
+> In this guide, we effectively did:
+> ```bash
+> java -jar assis.jar -sourcepath . -d docs/diagrams/src/
+> ```
+> But ASSIS does this by default, since this guide has no `src/main/java` or `src/` folders.
+>
 ---
 
 <!--
@@ -152,7 +164,7 @@ From here, you can:
 
 If something did not work as expected, please report it:
 
-👉 GitHub Issues  
+👉 ASSIS GitHub Issues  
 https://github.com/masmangan/assis/issues
 
 <!--
